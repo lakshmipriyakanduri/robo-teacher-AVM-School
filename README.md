@@ -123,3 +123,4 @@ Scale notes: list queries are paginated and indexed; login/report/import/export 
 4. Lift the suspension; the student can log in again. Reset their password: their old session ends.
 5. As a teacher: confirm there is no Suspend/Delete button, and `/api/admin/stats`, `/api/moderation/*` and `GET /api/reports` return 403.
 6. Delete a student with a reason; restore from Activity, Deleted items.
+
